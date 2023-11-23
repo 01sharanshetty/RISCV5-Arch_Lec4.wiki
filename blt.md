@@ -5,9 +5,9 @@ Example:
 ``` C
 blt $8, $9, label
 ```
-translates to
+This is equivalent to two real instructions. 
 ``` C
-slt $1, $8, $9
+slt $1, $8, $9               # 
 
 bne $1, $0, label
 ```
