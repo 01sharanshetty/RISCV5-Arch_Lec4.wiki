@@ -94,5 +94,11 @@ Example: jalr x0, ra, 0
 * Here at first x0 <- PC+4 (i.e the return address will be zero)
 * PC=[contents of ra] + 0 (i.e PC <- ra)
 
+Jalr instruction works similar to jal instruction but the only difference would be
+
+| jal |  jalr   |
+| --- | --- |
+|  PC=PC+offset  | PC=[contents of rs1]+ offset |
+|   Multiplication by 2 (logical shift)     |     No logical shift    |
 
 
