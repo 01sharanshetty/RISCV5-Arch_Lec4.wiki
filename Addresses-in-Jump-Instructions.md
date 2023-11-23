@@ -12,6 +12,8 @@
 * With 32 bits we can get 2 power 32 i.e 4GB of memory
 * 4GB space is divided into segments of size 256MB each
 
-
-
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/5c951116-5408-4388-8d10-7cc75c7f5121)
+
+* Say for example if the current instruction is in segment 2, then we can jump to any instruction within that segment 2.
+* An exception for this includes whenever there is a jump for the last word in the segment
+* Because as the initial value PC=PC+4, jump will occur to the next segment
