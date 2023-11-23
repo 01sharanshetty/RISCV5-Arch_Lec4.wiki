@@ -1,12 +1,9 @@
 
-
-
-
 ## Pseudo-instructions
 Pseudo-instructions do not have a direct hardware implementation. They are provided as a convenience for the programmer. When  pseudo-instructions are used the assembler translates them into equivalent real instructions.
 
 ## Branch if less than (blt)
-blt is a pseudo instruction that compares 2 registers, treating them as signed integers, and takes the label if one register is less than another.
+blt is a pseudo instruction that compares 2 registers, treating them as signed integers, and takes the label if one register is less than another register.
 
 Example:
 ``` C
