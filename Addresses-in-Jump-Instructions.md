@@ -30,6 +30,9 @@
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/ff7f3383-1967-40ec-ac3e-d658d2a47725)
 
 
+![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/d3a3e9e9-68b1-4372-a4ee-e966fd148594)
+
+
 2) Jump and link register
 
 
