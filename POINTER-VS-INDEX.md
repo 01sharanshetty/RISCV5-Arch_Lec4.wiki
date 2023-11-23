@@ -70,8 +70,16 @@ L: lw $t2, 0($t1)           # Load the value at the address stored in $t1 into $
     la t1, A            # Load the address of array A into t1
     addi s2, t1, 400    # Assuming each element in A is 4 bytes, so 100 elements * 4 bytes = 400
 
-L : lw t2, 0(t1)        # Load the value at the address stored in t1 into t2
+L:
+    lw t2, 0(t1)        # Load the value at the address stored in t1 into t2
     add s0, s0, t2      # Add the value in t2 to the sum in s0
     addi t1, t1, 4      # Increment the address in t1 by 4 (assuming 4-byte elements in array A)
+
     blt t1, s2, L       # Branch back to L if t1 is less than s2
 ``` 
+
+
+|S.No.|MIPS CODE|RISC-V CODE|
+|:----|:-------------|:----------|
+|1.|   trse4dr|Repeats the set of statements based on condition|
+
