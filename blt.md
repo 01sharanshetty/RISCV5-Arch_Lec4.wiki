@@ -5,4 +5,4 @@
 ``` 
  ## MIPS CODE 
 ``` C                                           
-    blt $t0, $s2, L          # Initialize s0 to 0
+    blt $t0, $s2, L          # Checks if $t0 is less than $s2
