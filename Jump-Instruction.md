@@ -84,7 +84,7 @@ Sudo instruction is not a actual instruction, It is implemented by some other ac
 
 
 Here the immediate instruction will be 12 bits
-There is multiplication by 2 (no shifting of bits)
+There is no multiplication by 2 (no shifting of bits)
 
 * Writes PC+4 to register destination rd (i.e rd <- PC+4)
 * Sets PC=[contents of rs]+ {32 bit sign extended Immediate address}
