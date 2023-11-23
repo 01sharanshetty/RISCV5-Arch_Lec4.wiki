@@ -80,6 +80,9 @@ Sudo instruction is not a actual instruction, It is implemented by some other ac
 
 **The opcode for jalr instruction is:** 1100111
 
+![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/6e692979-a58b-4a1f-acd4-da0e0b1d26dd)
+
+
 Here the immediate instruction will be 12 bits
 There is multiplication by 2 (no shifting of bits)
 
