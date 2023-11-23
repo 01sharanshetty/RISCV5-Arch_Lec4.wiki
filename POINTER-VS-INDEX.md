@@ -64,7 +64,7 @@ L: lw $t2, 0($t1)           # Load the value at the address stored in $t1 into $
     blt $t1, $s2, L         # Branch back to L if $t1 is less than $s2
 ``` 
 
-## RISC CODE:
+## RISC-V CODE:
 ``` C 
     mv s0, zero         # Initialize s0 to 0
     la t1, A            # Load the address of array A into t1
