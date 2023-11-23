@@ -32,4 +32,6 @@ add s0,s0,t2       # Add the value in $t2 to the sum in $s0
 add t0,t0,1        # Increment t0 by 1
 blt t0,s2,L        #here $s2=n, Branch back to L if t0 is less than s2
 ```
+<img width="254" alt="Screenshot 2023-11-23 210629" src="https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126808524/40b5ec36-0168-4c79-be74-d8cabaf1fcee">
 
+****Figure by considering &A[0] = x1000,A[0] = 2 and A[1]=3****
