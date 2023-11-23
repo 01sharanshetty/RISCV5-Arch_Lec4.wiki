@@ -1,7 +1,7 @@
 ## jr Instruction in MIPS
 The Jump Register instruction causes the PC to jump to the contents of the first source register.
 
-## It's syntax is:
+It's syntax is:
 jr $first source register's address
 
 example: jr $13.
