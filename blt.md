@@ -1,7 +1,14 @@
 ## Branch if less than (blt)
 The blt instruction compares 2 registers, treating them as signed integers, and takes a branch if one register is less than another.
+Example:
+blt $8, $9, 4
 
- ## C CODE  
+translates to
+
+slt $1, $8, $9
+bne $1, $0, 4 
+
+## C CODE  
 ``` C  
     if(i<n) goto L;
 
