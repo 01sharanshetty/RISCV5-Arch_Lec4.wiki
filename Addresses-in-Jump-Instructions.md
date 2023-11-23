@@ -2,11 +2,16 @@
 ![1](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/66fa7c31-19aa-41c0-938e-2e0150ff1fdc)
 
 * Using J instruction, we cannot jump anywhere in the memory space
-* We can specify a range given in 26
-*
-*
-*
-*
+* We can specify a range given in 26 bits
+* This 26 bit address is taken as a word address
+* So effectively in word it will be 28 bits
+* Hence jump within a segment will be 2 power 28 i.e 256MB
+
+
+
+* With 32 bits we can get 2 power 32 i.e 4GB of memory
+* 4GB space is divided into segments of size 256MB each
+
 
 
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/5c951116-5408-4388-8d10-7cc75c7f5121)
