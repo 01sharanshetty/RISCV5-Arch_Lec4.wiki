@@ -35,7 +35,7 @@ Hence we will be using Jump and link (jal) which is a UJ format instruction
 
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/25fcab79-5fda-48bf-830f-0e0e130175a1)
 
-### So how it works?
+**So how it works?**
 
 Lets us assume that the 20 bits stored in the instruction be: 10000100000110011001
 
@@ -56,7 +56,7 @@ This is the way how we will create a 32 bit immediate address in the case of jal
 
 **The opcode for jal instruction is:** 1101111
 
-### Functionality of jal instruction
+**Functionality of jal instruction**
 
 Example: jal x5, Imm[20:1]
 
