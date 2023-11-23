@@ -25,6 +25,9 @@
 
 1) Jump and link
 
+![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/25fcab79-5fda-48bf-830f-0e0e130175a1)
+
+
 2) Jump and link register
 
 
