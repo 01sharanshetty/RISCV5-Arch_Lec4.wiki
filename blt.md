@@ -10,5 +10,5 @@
 
 ## RISC-V CODE 
 ``` C                                           
-    blt s0, zero               # Checks if $s0 is less than zero
+    blt s0, zero               # Checks if s0 is less than zero
 ```
