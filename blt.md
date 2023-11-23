@@ -5,4 +5,10 @@
 ``` 
  ## MIPS CODE 
 ``` C                                           
-    blt $t0, $s2, L          # Checks if $t0 is less than $s2
+    blt $s0, $zero, L          # Checks if $s0 is less than zero
+```
+
+## RISC-V CODE 
+``` C                                           
+    blt s0, zero               # Checks if $s0 is less than zero
+```
