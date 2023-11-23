@@ -16,7 +16,7 @@ This is equivalent to two real instructions.
 ``` C
 slt $1, $8, $9               # If $8 is less that $9 then $1 is set to 1
 
-bne $1, $0, label
+bne $1, $0, label.           # $1 is not equal to $0 label is executed 
 ```
 
 ## C CODE  
