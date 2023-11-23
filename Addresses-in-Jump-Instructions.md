@@ -68,6 +68,28 @@ Example: jal x5, Imm[20:1]
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/d3a3e9e9-68b1-4372-a4ee-e966fd148594)
 
 
-2) Jump and link register
+### 2) Jump and link register (jalr)
+
+This is a special instruction which belongs to I-format which is mainly used to implement the return address.
+
+The return address ret is a sudo instruction.
+
+**What is sudo instruction?**
+Sudo instruction is not a actual instruction, It is implemented by some other actual instruction i.e jalr
+
+
+**The opcode for jalr instruction is:** 1100111
+
+Here the immediate instruction will be 12 bits
+There is multiplication by 2 (no shifting of bits)
+
+* Writes PC+4 to register destination rd (i.e rd <- PC+4)
+* Sets PC=[contents of rs]+ {32 bit sign extended Immediate address}
+
+Example: jalr x0, ra, 0
+
+* Here at first x0 <- PC+4 (i.e the return address will be zero)
+* PC=[contents of ra] + 0 (i.e PC <- ra)
+
 
 
