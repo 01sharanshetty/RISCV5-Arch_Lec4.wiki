@@ -8,6 +8,7 @@ Welcome!
 |4    |[Pointer vs Index](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/POINTER-VS-INDEX)|
 |5    |[Jump Instruction](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Addresses-in-Jump-Instructions)|
 |6    |[Jump Register Instruction](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/JUMP-REGISTER-(JR))|
+|7    |[Sorting Using Assembly Language](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Sorting-Using-Assembly-Language)|
 
 
 
