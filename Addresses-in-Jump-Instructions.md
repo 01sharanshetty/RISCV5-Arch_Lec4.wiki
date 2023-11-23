@@ -22,12 +22,38 @@
 
 # Jump Instruction in RISC V 
 
+There are 2 types of jump instructions in RISC V
 
-1) Jump and link
+### 1) Jump and link (jal)
+
+* For conditional statements like if else and for looping statements like while loop we use branch instructions
+* But, for function calls we don't use branch instructions
+* We may be jumping to some far off location using function calls
+
+Hence we will be using Jump and link (jal) which is a UJ format instruction
+
 
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/25fcab79-5fda-48bf-830f-0e0e130175a1)
 
+### So how it works?
+
+Lets say we have a 32bit immediate address, 
+The 20 bits be: 10000100000110011001
+
+using these 20 bits we need to create a 32bit immediate address
+
+The LSB 8 bits are 10011001 are placed in position [19:12] of the 32 bit immediate address
+
+next 1 bit i.e 1 is placed in position 11
+
+next 10 bits i.e 0000100000 are placed in position [10:1] 
+
+and the last bit i.e 1 is placed in position 20
+
+
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/ff7f3383-1967-40ec-ac3e-d658d2a47725)
+
+This is the way how we will create a 32 bit immediate address in the case of jal instruction
 
 
 ![image](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/d3a3e9e9-68b1-4372-a4ee-e966fd148594)
