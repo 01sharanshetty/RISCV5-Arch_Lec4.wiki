@@ -1,3 +1,4 @@
+# Jump Instruction in MIPS
 
 ![1](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/assets/126483491/66fa7c31-19aa-41c0-938e-2e0150ff1fdc)
 
@@ -17,3 +18,13 @@
 * Say for example if the current instruction is in segment 2, then we can jump to any instruction within that segment 2.
 * An exception for this includes whenever there is a jump for the last word in the segment
 * Because as the initial value PC=PC+4, jump will occur to the next segment
+
+
+# Jump Instruction in RISC V 
+
+
+1) Jump and link
+
+2) Jump and link register
+
+
