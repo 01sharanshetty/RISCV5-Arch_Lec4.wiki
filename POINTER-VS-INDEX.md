@@ -79,7 +79,5 @@ L:
 ``` 
 
 
-|S.No.|MIPS CODE|RISC-V CODE|
-|:----|:-------------|:----------|
-|1.|   trse4dr|Repeats the set of statements based on condition|
+
 
