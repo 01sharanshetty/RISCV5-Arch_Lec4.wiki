@@ -9,6 +9,4 @@ Welcome!
 |5    |[Jump Instruction](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Jump-Instruction)|
 |6    |[Jump Register Instruction](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Jump-Register-Instruction)|
 |7    |[Sorting Using Assembly Language](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Sorting-Using-Assembly-Language)|
-
-
-
+|8    |[Page Numbers & Videos Referred](https://github.com/01sharanshetty/RISCV5-Arch_Lec4/wiki/Page-Numbers-&-Videos-Referred)|
