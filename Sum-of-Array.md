@@ -1,18 +1,18 @@
 # C code for sum of array
 
 ```C
-s = 0;               // Initialize a variable 's' to 0
-i = 0;               // Initialize a counter 'i' to 0
+sum = 0;                       // Initialize a variable 'sum' to 0
+count = 0;                     // Initialize a counter 'count' to 0
 
-L:                   // Label 'L' indicating the start of a loop
-s = s + A[i];        // Add the value at index 'i' in array A to 's'
-i++;                 // Increment the counter 'i'
-if (i < n) goto L;   // If 'i' is less than 'n', jump back to label 'L'
+Label_L:                       // Label 'L' indicating the start of a loop
+sum = sum + Array_a[count];    // Add the value at index 'count' in array Array_a to 'sum'
+i++;                           // Increment the counter 'count'
+if (count < n) goto Label_L;   // If 'count' is less than 'n', jump back to label 'Label_L'
 
-// The loop continues until 'i' is not less than 'n'
+// The loop continues until 'count' is not less than 'n'
 
 ```
-In simpler terms, this code calculates the sum of elements in an array A. It initializes a sum variable s to 0 and a counter i to 0. It then iterates through the array, adding each element to the sum until it reaches the end of the array (n). The loop is controlled by the if statement and the goto statement, which directs the program back to the label L as long as the condition (i < n) is true.
+In simpler terms, this code calculates the sum of elements in an array Array_a. It initializes a sum variable sum to 0 and a counter count to 0. It then iterates through the array, adding each element to the sum until it reaches the end of the array (n). The loop is controlled by the if statement and the goto statement, which directs the program back to the label Label_L as long as the condition (count < n) is true.
 
 # MIPS code for sum of array
 
