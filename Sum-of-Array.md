@@ -32,7 +32,7 @@ In simpler terms, this code initializes a sum ($s0) to 0 and a counter ($t0) to 
 ```C
  mv s0,zero         # Initialize s0 to 0
  mv t0,zero         # Initialize t0 to 0
-L:add t1,t1,t0    
+L:add t1,t1,t0      # adding t0 4 times to t1 
   add t1,t1,t0
   add t1,t1,t0
   add t1,t1,t0
